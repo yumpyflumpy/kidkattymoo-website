@@ -284,6 +284,7 @@ footer .bye{font-family:var(--display);font-size:2rem;font-weight:400;color:var(
         <li><a href="#albums">Albums</a></li>
         <li><a href="#play">Play</a></li>
         <li><a href="#printables">Printables</a></li>
+        <li class="np"><a href="#bedtime">Bedtime</a></li>
         <li class="np"><a href="#parents">Parents</a></li>
       </ul>
     </div>
@@ -530,6 +531,34 @@ footer .bye{font-family:var(--display);font-size:2rem;font-weight:400;color:var(
   <svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C200 0 420 56 720 26 C1020 0 1220 56 1440 24 L1440 56 L0 56Z" fill="#fffaf3"/></svg>
 </section>
 
+<style>
+.moon-band{background:radial-gradient(circle at 12% 20%,#ffffffcc 0 1.5px,transparent 2.5px) 0 0/230px 190px,radial-gradient(circle at 70% 60%,#ffffff70 0 1px,transparent 2px) 0 0/170px 210px,linear-gradient(#141b45,#26306b);color:#fff}
+.moon{display:grid;grid-template-columns:auto minmax(0,1fr);gap:48px;align-items:center;max-width:980px}
+.moon-pic{width:230px;max-width:100%;height:auto;display:block;border-radius:28px;border:4px solid #fff3c4;box-shadow:0 0 0 10px #ffffff14,0 0 60px 10px #ffe7a066}
+.moon h2{color:#fff3c4}
+.moon-info{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.moon-info ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-weight:800}
+.moon-info .small{color:#ffffffbf}
+.btn.moonbtn{background:#fff3c4}
+@media (max-width:700px){.moon{grid-template-columns:1fr;justify-items:center;text-align:center;gap:28px}.moon-info{align-items:center}.moon-pic{width:180px}}
+</style>
+<section class="band moon-band" id="bedtime">
+  <div class="wrap moon">
+    <a href="https://www.youtube.com/playlist?list=PLaRu12gM06eE" target="_blank" rel="noopener"><img class="moon-pic" src="grandma-moon.webp" alt="Grandma Moon, a kind smiling moon with round glasses, resting on a soft cloud" width="296" height="440"></a>
+    <div class="moon-info">
+      <span class="pill eyebrow" style="background:#fff3c4;color:#141b45">Bedtime stories</span>
+      <h2>Sleepy stories with Grandma Moon</h2>
+      <p>When the dancing is done, Grandma Moon is here to tell a gentle bedtime story. Her calm, slow storytelling helps little ones settle down and drift off to sleep.</p>
+      <ul>
+        <li>🌙 Soothing stories told by Grandma Moon</li>
+        <li>😴 Calm and slow, to wind down at bedtime</li>
+        <li>🎄 Includes Follow the Glow, our Christmas story</li>
+      </ul>
+      <a class="btn moonbtn" href="https://www.youtube.com/playlist?list=PLaRu12gM06eE" target="_blank" rel="noopener">▶ Listen on YouTube</a>
+      <p class="small">Tip: turn the screen down low and just listen together.</p>
+    </div>
+  </div>
+</section>
 <section class="band parents-band" id="parents">
   <div class="wrap parents">
     <div style="display:flex;flex-direction:column;gap:20px;min-width:0">
